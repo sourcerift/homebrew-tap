@@ -1,6 +1,6 @@
 cask "sourcerift@beta" do
-  version "0.4.0-beta.2"
-  sha256 "beac8693dc29dfbdaa2cc78584d41816ff1f432ec160f9608ce818b342817af4"
+  version "0.4.0-beta.3"
+  sha256 "f9cb2791339e3b8f613dd723c76da17f8400bcf39f65cf838159fe47d428061c"
 
   url "https://github.com/sourcerift/homebrew-tap/releases/download/v#{version}/SourceRift-macOS-arm64.zip"
   name "SourceRift Beta"
